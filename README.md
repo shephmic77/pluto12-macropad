@@ -2,6 +2,8 @@
 
 An 11-key macropad with a rotary encoder, assembled at a Penn State IEEE workshop and customized for music, coding, and everyday desktop shortcuts.
 
+[Portfolio project card](https://michael-shepherd.vercel.app/?project=macropad)
+
 > **Status:** The keymap compiles for `psuieee/pluto12`. The final physical button order and launcher actions still need to be tested on the pad. In particular, the original USB device reported `VID_4748`, while the QMK board definition currently uses `VID_4747`; confirm the PCB is a Pluto12 before flashing.
 
 ## Intended layout
